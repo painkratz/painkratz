@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 282" width="880" height="282" role="img" aria-label="Terminal: whoami — tkwind, tools that show their work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 282" width="880" height="282" role="img" aria-label="Terminal: whoami — painkratz, tools that show their work">
   <defs>
     <clipPath id="win"><rect x="0" y="0" width="880" height="282" rx="14"/></clipPath>
     <style>
@@ -27,7 +27,7 @@
         100%     { clip-path: inset(-4px 0% -4px 0); }
       }
       @keyframes t3 {
-        0%, 44%  { clip-path: inset(-4px 100% -4px 0); animation-timing-function: steps(21); }
+        0%, 44%  { clip-path: inset(-4px 100% -4px 0); animation-timing-function: steps(24); }
         52%      { clip-path: inset(-4px 0% -4px 0); }
         100%     { clip-path: inset(-4px 0% -4px 0); }
       }
@@ -62,20 +62,20 @@
     <circle cx="24" cy="19" r="6" fill="#FF6B6B" opacity=".85"/>
     <circle cx="46" cy="19" r="6" fill="#FFB86B" opacity=".85"/>
     <circle cx="68" cy="19" r="6" fill="#7FD8D2" opacity=".85"/>
-    <text x="440" y="24" text-anchor="middle" class="dim" font-size="13" opacity=".7">tkwind@github: ~</text>
+    <text x="440" y="24" text-anchor="middle" class="dim" font-size="13" opacity=".7">painkratz@github: ~</text>
   </g>
   <rect x=".5" y=".5" width="879" height="281" rx="14" fill="none" stroke="#1B3A4B"/>
 
   <!-- session -->
   <text class="t1" x="28" y="72"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
-  <text class="o1" x="28" y="98"><tspan class="ok">tkwind</tspan><tspan class="dim"> — I build tools that show their work</tspan></text>
+  <text class="o1" x="28" y="98"><tspan class="ok">painkratz</tspan><tspan class="dim"> — I build tools that show their work</tspan></text>
 
   <text class="t2" x="28" y="132"><tspan class="prompt">$ </tspan><tspan class="cmd">pip install repoclean-cli &amp;&amp; repoclean scan</tspan></text>
-  <!-- TODO(tkwind): replace these two output lines with verbatim `repoclean scan` output — never invented numbers -->
+  <!-- TODO(painkratz): replace these two output lines with verbatim `repoclean scan` output — never invented numbers -->
   <text class="o2" x="28" y="158"><tspan class="ok">✓</tspan><tspan class="dim"> scan complete — report written, evidence attached</tspan></text>
   <text class="o3" x="28" y="184"><tspan class="dim"># try it on your own repo</tspan></text>
 
-  <text class="t3" x="28" y="218"><tspan class="prompt">$ </tspan><tspan class="cmd">tkwind --principles</tspan></text>
+  <text class="t3" x="28" y="218"><tspan class="prompt">$ </tspan><tspan class="cmd">painkratz --principles</tspan></text>
   <text class="o4" x="28" y="244"><tspan class="dim">[1] evidence first   [2] label the guesses   [3] ship small, ship often</tspan></text>
 
   <g class="caretline">

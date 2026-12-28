@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="TKWIND — developer tools that show their work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="PAINKRATZ — web &amp; API security, developer tools">
   <defs>
     <linearGradient id="bandg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%"   stop-color="#fff" stop-opacity="0"/>
@@ -106,52 +106,52 @@
 
   <rect width="1200" height="300" fill="#0A1420"/>
 
-  <text class="boot" x="250" y="34" fill="#4A6A7E">// TKWIND@GITHUB — SIGNAL LOCKED</text>
+  <text class="boot" x="90" y="34" fill="#4A6A7E">// PAINKRATZ@GITHUB — SIGNAL LOCKED</text>
 
   <g class="jit">
     <!-- chromatic ghosts (flash during the glitch blip) -->
     <g class="ghost">
-    <text class="art l1" x="247.6" y="60.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">████████╗██╗  ██╗██╗    ██╗██╗███╗   ██╗██████╗ </text>
-    <text class="art l2" x="247.6" y="85.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">╚══██╔══╝██║ ██╔╝██║    ██║██║████╗  ██║██╔══██╗</text>
-    <text class="art l3" x="247.6" y="110.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">   ██║   █████╔╝ ██║ █╗ ██║██║██╔██╗ ██║██║  ██║</text>
-    <text class="art l4" x="247.6" y="135.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">   ██║   ██╔═██╗ ██║███╗██║██║██║╚██╗██║██║  ██║</text>
-    <text class="art l5" x="247.6" y="160.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">   ██║   ██║  ██╗╚███╔███╔╝██║██║ ╚████║██████╔╝</text>
-    <text class="art l6" x="247.6" y="185.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">   ╚═╝   ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚═════╝ </text>
+    <text class="art l1" x="87.6" y="60.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">██████╗  █████╗ ██╗███╗   ██╗██╗  ██╗██████╗  █████╗ ████████╗███████╗</text>
+    <text class="art l2" x="87.6" y="85.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">██╔══██╗██╔══██╗██║████╗  ██║██║ ██╔╝██╔══██╗██╔══██╗╚══██╔══╝╚══███╔╝</text>
+    <text class="art l3" x="87.6" y="110.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">██████╔╝███████║██║██╔██╗ ██║█████╔╝ ██████╔╝███████║   ██║     ███╔╝ </text>
+    <text class="art l4" x="87.6" y="135.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">██╔═══╝ ██╔══██║██║██║╚██╗██║██╔═██╗ ██╔══██╗██╔══██║   ██║    ███╔╝  </text>
+    <text class="art l5" x="87.6" y="160.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">██║     ██║  ██║██║██║ ╚████║██║  ██╗██║  ██║██║  ██║   ██║   ███████╗</text>
+    <text class="art l6" x="87.6" y="185.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#FF6B6B">╚═╝     ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝</text>
     </g>
     <g class="ghost">
-    <text class="art l1" x="252.4" y="60.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">████████╗██╗  ██╗██╗    ██╗██╗███╗   ██╗██████╗ </text>
-    <text class="art l2" x="252.4" y="85.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">╚══██╔══╝██║ ██╔╝██║    ██║██║████╗  ██║██╔══██╗</text>
-    <text class="art l3" x="252.4" y="110.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   █████╔╝ ██║ █╗ ██║██║██╔██╗ ██║██║  ██║</text>
-    <text class="art l4" x="252.4" y="135.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   ██╔═██╗ ██║███╗██║██║██║╚██╗██║██║  ██║</text>
-    <text class="art l5" x="252.4" y="160.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   ██║  ██╗╚███╔███╔╝██║██║ ╚████║██████╔╝</text>
-    <text class="art l6" x="252.4" y="185.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ╚═╝   ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚═════╝ </text>
+    <text class="art l1" x="92.4" y="60.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██████╗  █████╗ ██╗███╗   ██╗██╗  ██╗██████╗  █████╗ ████████╗███████╗</text>
+    <text class="art l2" x="92.4" y="85.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██╔══██╗██╔══██╗██║████╗  ██║██║ ██╔╝██╔══██╗██╔══██╗╚══██╔══╝╚══███╔╝</text>
+    <text class="art l3" x="92.4" y="110.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██████╔╝███████║██║██╔██╗ ██║█████╔╝ ██████╔╝███████║   ██║     ███╔╝ </text>
+    <text class="art l4" x="92.4" y="135.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██╔═══╝ ██╔══██║██║██║╚██╗██║██╔═██╗ ██╔══██╗██╔══██║   ██║    ███╔╝  </text>
+    <text class="art l5" x="92.4" y="160.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██║     ██║  ██║██║██║ ╚████║██║  ██╗██║  ██║██║  ██║   ██║   ███████╗</text>
+    <text class="art l6" x="92.4" y="185.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">╚═╝     ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝</text>
     </g>
     <!-- dim base -->
-    <text class="art l1" x="250.0" y="60.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">████████╗██╗  ██╗██╗    ██╗██╗███╗   ██╗██████╗ </text>
-    <text class="art l2" x="250.0" y="85.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">╚══██╔══╝██║ ██╔╝██║    ██║██║████╗  ██║██╔══██╗</text>
-    <text class="art l3" x="250.0" y="110.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">   ██║   █████╔╝ ██║ █╗ ██║██║██╔██╗ ██║██║  ██║</text>
-    <text class="art l4" x="250.0" y="135.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">   ██║   ██╔═██╗ ██║███╗██║██║██║╚██╗██║██║  ██║</text>
-    <text class="art l5" x="250.0" y="160.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">   ██║   ██║  ██╗╚███╔███╔╝██║██║ ╚████║██████╔╝</text>
-    <text class="art l6" x="250.0" y="185.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">   ╚═╝   ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚═════╝ </text>
+    <text class="art l1" x="90.0" y="60.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">██████╗  █████╗ ██╗███╗   ██╗██╗  ██╗██████╗  █████╗ ████████╗███████╗</text>
+    <text class="art l2" x="90.0" y="85.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">██╔══██╗██╔══██╗██║████╗  ██║██║ ██╔╝██╔══██╗██╔══██╗╚══██╔══╝╚══███╔╝</text>
+    <text class="art l3" x="90.0" y="110.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">██████╔╝███████║██║██╔██╗ ██║█████╔╝ ██████╔╝███████║   ██║     ███╔╝ </text>
+    <text class="art l4" x="90.0" y="135.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">██╔═══╝ ██╔══██║██║██║╚██╗██║██╔═██╗ ██╔══██╗██╔══██║   ██║    ███╔╝  </text>
+    <text class="art l5" x="90.0" y="160.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">██║     ██║  ██║██║██║ ╚████║██║  ██╗██║  ██║██║  ██║   ██║   ███████╗</text>
+    <text class="art l6" x="90.0" y="185.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#3A5C72">╚═╝     ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝</text>
     <!-- lit copy, revealed by the sweeping band -->
     <g class="brt" mask="url(#sweep)" filter="url(#bloom)">
-    <text class="art l1" x="250.0" y="60.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">████████╗██╗  ██╗██╗    ██╗██╗███╗   ██╗██████╗ </text>
-    <text class="art l2" x="250.0" y="85.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">╚══██╔══╝██║ ██╔╝██║    ██║██║████╗  ██║██╔══██╗</text>
-    <text class="art l3" x="250.0" y="110.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   █████╔╝ ██║ █╗ ██║██║██╔██╗ ██║██║  ██║</text>
-    <text class="art l4" x="250.0" y="135.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   ██╔═██╗ ██║███╗██║██║██║╚██╗██║██║  ██║</text>
-    <text class="art l5" x="250.0" y="160.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ██║   ██║  ██╗╚███╔███╔╝██║██║ ╚████║██████╔╝</text>
-    <text class="art l6" x="250.0" y="185.0" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">   ╚═╝   ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚═════╝ </text>
+    <text class="art l1" x="90.0" y="60.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██████╗  █████╗ ██╗███╗   ██╗██╗  ██╗██████╗  █████╗ ████████╗███████╗</text>
+    <text class="art l2" x="90.0" y="85.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██╔══██╗██╔══██╗██║████╗  ██║██║ ██╔╝██╔══██╗██╔══██╗╚══██╔══╝╚══███╔╝</text>
+    <text class="art l3" x="90.0" y="110.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██████╔╝███████║██║██╔██╗ ██║█████╔╝ ██████╔╝███████║   ██║     ███╔╝ </text>
+    <text class="art l4" x="90.0" y="135.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██╔═══╝ ██╔══██║██║██║╚██╗██║██╔═██╗ ██╔══██╗██╔══██║   ██║    ███╔╝  </text>
+    <text class="art l5" x="90.0" y="160.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">██║     ██║  ██║██║██║ ╚████║██║  ██╗██║  ██║██║  ██║   ██║   ███████╗</text>
+    <text class="art l6" x="90.0" y="185.0" textLength="1020" lengthAdjust="spacingAndGlyphs" fill="#7FD8D2">╚═╝     ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝</text>
     </g>
   </g>
 
   <!-- tagline -->
   <g class="tag">
-    <text x="250" y="240" font-size="19" fill="#FFB86B">$</text>
-    <text class="p1" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="396" lengthAdjust="spacingAndGlyphs">web &amp; API security · developer tools</text>
-    <text class="p2" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="374" lengthAdjust="spacingAndGlyphs">evidence first — label the guesses</text>
-    <text class="p3" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="495" lengthAdjust="spacingAndGlyphs">CLI design · API debugging · auditable agents</text>
-    <text class="p4" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="407" lengthAdjust="spacingAndGlyphs">Python · TypeScript · FastAPI · React</text>
-    <rect class="caret" x="274" y="225" width="10" height="19" fill="#7FD8D2"/>
+    <text x="90" y="240" font-size="19" fill="#FFB86B">$</text>
+    <text class="p1" x="112" y="240" font-size="19" fill="#7FD8D2" textLength="396" lengthAdjust="spacingAndGlyphs">web &amp; API security · developer tools</text>
+    <text class="p2" x="112" y="240" font-size="19" fill="#7FD8D2" textLength="374" lengthAdjust="spacingAndGlyphs">evidence first — label the guesses</text>
+    <text class="p3" x="112" y="240" font-size="19" fill="#7FD8D2" textLength="495" lengthAdjust="spacingAndGlyphs">CLI design · API debugging · auditable agents</text>
+    <text class="p4" x="112" y="240" font-size="19" fill="#7FD8D2" textLength="407" lengthAdjust="spacingAndGlyphs">Python · TypeScript · FastAPI · React</text>
+    <rect class="caret" x="114" y="225" width="10" height="19" fill="#7FD8D2"/>
   </g>
 
   <!-- CRT overlays -->

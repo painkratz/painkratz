@@ -136,7 +136,7 @@ def dashboard(u, theme, c):
 
     W, H = 880, 232
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-         f'role="img" aria-label="GitHub activity dashboard for {USER}">',
+         f'role="img" aria-label="GitHub activity dashboard for painkratz">',
          f"<style>{STYLE}</style>",
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{c["border"]}"/>']
 
@@ -145,7 +145,7 @@ def dashboard(u, theme, c):
     # Stars tile intentionally omitted while the count is small — small public
     # numbers undercut the page. Reinstate ("star", fmt(stars), "stars earned")
     # when it's worth showing.
-    # TODO(tkwind): pull PyPI monthly downloads for repoclean-cli from the
+    # TODO(painkratz): pull PyPI monthly downloads for repoclean-cli from the
     # pypistats.org API here and surface it on the repoclean card once you've
     # decided the number is worth displaying.
     stats = [("commit", fmt(u["contributionsCollection"]["totalCommitContributions"]), "commits"),
