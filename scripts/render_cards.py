@@ -9,7 +9,7 @@ import os
 import pathlib
 import urllib.request
 
-USER = "tkwind"
+USER = "painkratz"
 FEATURED = ["repoclean", "PostSense", "Apply_AI", "ai-outreach-assistant"]
 OUT = pathlib.Path(__file__).resolve().parent.parent / "generated"
 
