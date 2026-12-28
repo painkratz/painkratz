@@ -12,25 +12,27 @@
       and see the TODO in scripts/render_cards.py)
     · count of token formats repoclean detects (flagship line)
     · verbatim `repoclean scan` output (assets/terminal.svg)
-    · LinkedIn badge in the row below, same pill style as the others
   ─────────────────────────────────────────────────────────────
 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="painkratz — developer tools that show their work" src="./assets/header-dark.svg" width="100%">
+  <img alt="tkwind — web & API security, developer tools" src="./assets/header-dark.svg" width="100%">
 </picture>
 
 <div align="center">
 
 <a href="https://pypi.org/project/repoclean-cli/"><img alt="PyPI — repoclean-cli" src="./assets/badge-pypi.svg"></a>&nbsp;
 <a href="https://tkwind.github.io/PostSense/"><img alt="PostSense live demo" src="./assets/badge-demo.svg"></a>&nbsp;
+<a href="https://www.linkedin.com/in/trishir-kumar-vind"><img alt="LinkedIn" src="./assets/badge-linkedin.svg"></a>&nbsp;
 
 
 </div>
 
 <br>
+
+I find broken access control in web apps and APIs, and build developer tools.
 
 Most tools tell you *what* happened. Mine tell you *why* — and admit it when they're guessing.
 
@@ -40,8 +42,8 @@ Most tools tell you *what* happened. Mine tell you *why* — and admit it when t
 
 ```toml
 [painkratz]
-now      = "building developer tools that explain themselves"
-ask_me   = ["CLI design", "auditable LLM agents", "why your API returns 405"]
+now      = "access-control research, and developer tools that explain themselves"
+ask_me   = ["broken access control", "CLI design", "auditable LLM agents", "why your API returns 405"]
 weekends = "tuning a 3D printer — and the slicer fork it demanded"
 ```
 

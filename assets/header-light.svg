@@ -147,7 +147,7 @@
   <!-- tagline -->
   <g class="tag">
     <text x="250" y="240" font-size="19" fill="#FFB86B">$</text>
-    <text class="p1" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="396" lengthAdjust="spacingAndGlyphs">developer tools that show their work</text>
+    <text class="p1" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="396" lengthAdjust="spacingAndGlyphs">web &amp; API security · developer tools</text>
     <text class="p2" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="374" lengthAdjust="spacingAndGlyphs">evidence first — label the guesses</text>
     <text class="p3" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="495" lengthAdjust="spacingAndGlyphs">CLI design · API debugging · auditable agents</text>
     <text class="p4" x="272" y="240" font-size="19" fill="#7FD8D2" textLength="407" lengthAdjust="spacingAndGlyphs">Python · TypeScript · FastAPI · React</text>
