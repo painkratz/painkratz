@@ -9,8 +9,7 @@
 <div align="center">
 
 <a href="https://pypi.org/project/repoclean-cli/"><img alt="PyPI — repoclean-cli" src="./assets/badge-pypi.svg"></a>&nbsp;
-<a href="https://www.linkedin.com/in/trishir-kumar-vind"><img alt="LinkedIn" src="./assets/badge-linkedin.svg"></a>&nbsp;
-
+<a href="https://www.linkedin.com/in/trishir-kumar-vind"><img alt="LinkedIn" src="./assets/badge-linkedin.svg"></a>
 
 </div>
 
