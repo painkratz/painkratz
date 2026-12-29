@@ -9,7 +9,6 @@
 <div align="center">
 
 <a href="https://pypi.org/project/repoclean-cli/"><img alt="PyPI — repoclean-cli" src="./assets/badge-pypi.svg"></a>&nbsp;
-<a href="https://painkratz.github.io/PostSense/"><img alt="PostSense live demo" src="./assets/badge-demo.svg"></a>&nbsp;
 <a href="https://www.linkedin.com/in/trishir-kumar-vind"><img alt="LinkedIn" src="./assets/badge-linkedin.svg"></a>&nbsp;
 
 
@@ -38,31 +37,24 @@ I find broken access control in web apps and APIs: IDORs, missing authorization,
     <img alt="repoclean — repo hygiene CLI with secrets detection" width="49%" src="./generated/repo-repoclean-dark.svg">
   </picture>
 </a>
-<a href="https://github.com/painkratz/PostSense">
+<a href="https://github.com/painkratz/Strata">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="./generated/repo-PostSense-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./generated/repo-PostSense-light.svg">
-    <img alt="PostSense — intelligence-backed API debugging" width="49%" src="./generated/repo-PostSense-dark.svg">
+    <source media="(prefers-color-scheme: dark)"  srcset="./generated/repo-Strata-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./generated/repo-Strata-light.svg">
+    <img alt="Strata — zero-telemetry IaC security policy engine in Rust" width="49%" src="./generated/repo-Strata-dark.svg">
   </picture>
 </a>
-<a href="https://github.com/painkratz/Apply_AI">
+<a href="https://github.com/painkratz/pn532-sigio-esp32">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="./generated/repo-Apply_AI-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./generated/repo-Apply_AI-light.svg">
-    <img alt="Apply_AI — AI job application tracker" width="49%" src="./generated/repo-Apply_AI-dark.svg">
-  </picture>
-</a>
-<a href="https://github.com/painkratz/ai-outreach-assistant">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="./generated/repo-ai-outreach-assistant-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./generated/repo-ai-outreach-assistant-light.svg">
-    <img alt="ai-outreach-assistant — agentic lead scoring" width="49%" src="./generated/repo-ai-outreach-assistant-dark.svg">
+    <source media="(prefers-color-scheme: dark)"  srcset="./generated/repo-pn532-sigio-esp32-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./generated/repo-pn532-sigio-esp32-light.svg">
+    <img alt="pn532-sigio-esp32 — MIFARE Classic emulation with a PN532 and an ESP32-S3" width="49%" src="./generated/repo-pn532-sigio-esp32-dark.svg">
   </picture>
 </a>
 
 </div>
 
-Try them: `pip install repoclean-cli` · [PostSense demo](https://painkratz.github.io/PostSense/) · [Apply_AI demo](https://apply-ai-iota.vercel.app/)
+Try it: `pip install repoclean-cli` · [Strata quickstart](https://github.com/painkratz/Strata#quickstart) · [pn532-sigio-esp32 quick start](https://github.com/painkratz/pn532-sigio-esp32#quick-start)
 
 <details>
 <summary>Activity</summary>

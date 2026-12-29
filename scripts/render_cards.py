@@ -10,7 +10,7 @@ import pathlib
 import urllib.request
 
 USER = "painkratz"
-FEATURED = ["repoclean", "PostSense", "Apply_AI", "ai-outreach-assistant"]
+FEATURED = ["repoclean", "Strata", "pn532-sigio-esp32"]
 OUT = pathlib.Path(__file__).resolve().parent.parent / "generated"
 
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace"
