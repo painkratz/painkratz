@@ -21,6 +21,7 @@ I find broken access control in web apps and APIs: IDORs, missing authorization,
 
 | ID | Product | Class | Severity |
 | :-- | :-- | :-- | :-- |
+| [GHSA-vjr3-hmwp-vmcj](https://github.com/WWBN/AVideo/security/advisories/GHSA-vjr3-hmwp-vmcj) | AVideo | CWE-79, unauthenticated XSS leading to administrator takeover | Medium (6.1) |
 | [GHSA-jfm9-9w4x-7w3c](https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-jfm9-9w4x-7w3c) | Taskosaur | CWE-862, cross-tenant information disclosure | Medium (5.0) |
 
 <sub>Further findings in coordinated disclosure.</sub>
