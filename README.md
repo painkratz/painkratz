@@ -21,6 +21,7 @@ I find broken access control in web apps and APIs: IDORs, missing authorization,
 
 | ID | Product | Class | Severity |
 | :-- | :-- | :-- | :-- |
+| [GHSA-hxfv-wqjj-36xq](https://github.com/WWBN/AVideo/security/advisories/GHSA-hxfv-wqjj-36xq) | AVideo | CWE-682, PayPal withdrawals pay wallet units as real money | Medium (6.5) |
 | [GHSA-8j42-hxxr-8q5x](https://github.com/WWBN/AVideo/security/advisories/GHSA-8j42-hxxr-8q5x) | AVideo | CWE-345, privilege escalation to administrator via forged video hash | High (7.2) |
 | [GHSA-jm93-xcw5-x3r5](https://github.com/WWBN/AVideo/security/advisories/GHSA-jm93-xcw5-x3r5) | AVideo | CWE-639, unauthenticated disclosure of any video's viewer list | Medium (5.3) |
 | [GHSA-vjr3-hmwp-vmcj](https://github.com/WWBN/AVideo/security/advisories/GHSA-vjr3-hmwp-vmcj) | AVideo | CWE-79, unauthenticated XSS leading to administrator takeover | Medium (6.1) |
